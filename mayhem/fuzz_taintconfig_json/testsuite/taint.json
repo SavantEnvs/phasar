@@ -1,0 +1,2 @@
+{"name":"selftest","version":1.0,"functions":[
+      {"name":"source","ret":"source"},{"name":"sink","params":{"sink":[0]}}]}

@@ -1,0 +1,21 @@
+{
+    "AliasSets": [
+        [
+            "apply.0"
+        ],
+        [
+            "0",
+            "8",
+            "11"
+        ],
+        [
+            "7"
+        ]
+    ],
+    "AnalyzedFunctions": [
+        "main",
+        "inc",
+        "dec",
+        "apply"
+    ]
+}

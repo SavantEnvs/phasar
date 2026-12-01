@@ -1,0 +1,10 @@
+project: savantenvs/phasar
+target: fuzz_alias_ir
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_alias_ir/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_alias_ir
+    libfuzzer: true
+    timeout: 10
