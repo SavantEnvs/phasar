@@ -1,0 +1,33 @@
+{
+    "__psrCRuntimeGlobalCtorsModel": null,
+    "__psrCRuntimeGlobalDtorsModel": [
+        22,
+        26
+    ],
+    "apply": [
+        15,
+        16
+    ],
+    "dec": [
+        5
+    ],
+    "free": [
+        18
+    ],
+    "inc": [
+        5
+    ],
+    "main": [
+        21,
+        25
+    ],
+    "malloc": [
+        8
+    ],
+    "sink": [
+        17
+    ],
+    "source": [
+        12
+    ]
+}
